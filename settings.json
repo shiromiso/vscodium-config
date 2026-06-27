@@ -1,0 +1,45 @@
+{
+    "abacusAgent.defaultModel": "CLAUDE_V4_8_OPUS_THINKING",
+    "abacusAgent.defaultPermissionMode": "planMode",
+
+    "editor.smoothScrolling": true,
+    "workbench.list.smoothScrolling": true,
+    "terminal.integrated.smoothScrolling": true,
+    "editor.scrollBeyondLastLine": false,
+    "editor.stickyScroll.enabled": false,
+    "editor.scrollPredominantAxis": true,
+    "editor.mouseWheelScrollSensitivity": 0.3,
+    "editor.fastScrollSensitivity": 3,
+
+    "window.restoreWindows": "none",
+    "workbench.startupEditor": "none",
+
+    "editor.selectionHighlight": false,
+    "editor.wordSeparators": "`~!@#$%^&*()-=+[{]}\\|;:'\",.<>/?“”",
+
+    "terminal.integrated.initialHint": false,
+    
+    "highlight-selection.borderWidth": "1px",
+    "highlight-selection.borderRadius": "0px",
+    "highlight-selection.borderColor": "#e8db61",
+    "highlight-selection.backgroundColor": "",
+    "highlight-selection.caseSensitive": true,
+    "highlight-selection.wholeWordMatching": true,
+    "highlight-selection.highlightSelf": false,
+    "highlight-selection.color": "",
+    "highlight-selection.prefixText": "Occurrences: ",
+
+    "workbench.colorTheme": "Monokai Classic",
+    "workbench.colorCustomizations": {
+        "peekView.border": "#e8db61",
+        "editor.findMatchHighlightBackground": "#00000000",
+        "editor.findMatchHighlightBorder": "#ae81ff",
+        "editor.findMatchBackground": "#e8db61",
+        "editor.findMatchHighlightForeground": "#000000",
+        "editor.findMatchBorder": "#00000000",
+        "editorError.foreground": "#00000000",
+        "editorWarning.foreground": "#00000000",
+        "editorInfo.foreground": "#00000000"
+    },
+    "search.searchEditor.doubleClickBehaviour": "selectWord",
+}

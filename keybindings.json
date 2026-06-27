@@ -1,0 +1,172 @@
+// Place your key bindings in this file to override the defaults
+[
+  {
+    "key": "cmd+alt+e",
+    "command": "settings.cycle",
+    "args": {
+      "id": "toggle-error-squiggles",
+      "values": [
+        {
+          "workbench.colorCustomizations": {
+            "peekView.border": "#e8db61",
+
+            "editor.findMatchHighlightBackground": "#00000000",
+            "editor.findMatchHighlightBorder": "#ae81ff",
+            
+            "editor.findMatchBackground": "#e8db61",
+            // There is a bug either in VSCode or the theme.
+            // findMatchForeground and findMatchHighlightForeground are flipped.
+            "editor.findMatchHighlightForeground": "#000000",
+            "editor.findMatchBorder": "#00000000",
+
+            "editorError.foreground": "#00000000",
+            "editorWarning.foreground": "#00000000",
+            "editorInfo.foreground": "#00000000"
+          },
+        },
+        {
+          "workbench.colorCustomizations": {
+            "peekView.border": "#e8db61",
+
+            "editor.findMatchHighlightBackground": "#00000000",
+            "editor.findMatchHighlightBorder": "#ae81ff",
+            
+            "editor.findMatchBackground": "#e8db61",
+            // There is a bug either in VSCode or the theme.
+            // findMatchForeground and findMatchHighlightForeground are flipped.
+            "editor.findMatchHighlightForeground": "#000000",
+            "editor.findMatchBorder": "#00000000",
+
+            "editorError.foreground": null,
+            "editorWarning.foreground": null,
+            "editorInfo.foreground": null
+          },
+        }
+      ]
+    }
+  },
+  {
+    "key": "cmd+1",
+    "command": "workbench.action.openEditorAtIndex1"
+  },
+  {
+    "key": "cmd+2",
+    "command": "workbench.action.openEditorAtIndex2"
+  },
+  {
+    "key": "cmd+3",
+    "command": "workbench.action.openEditorAtIndex3"
+  },
+  {
+    "key": "cmd+4",
+    "command": "workbench.action.openEditorAtIndex4"
+  },
+  {
+    "key": "cmd+5",
+    "command": "workbench.action.openEditorAtIndex5"
+  },
+  {
+    "key": "cmd+6",
+    "command": "workbench.action.openEditorAtIndex6"
+  },
+  {
+    "key": "cmd+7",
+    "command": "workbench.action.openEditorAtIndex7"
+  },
+  {
+    "key": "cmd+8",
+    "command": "workbench.action.openEditorAtIndex8"
+  },
+  {
+    "key": "cmd+9",
+    "command": "workbench.action.openEditorAtIndex9"
+  },
+
+  {
+    "key": "ctrl+1",
+    "command": "workbench.action.focusFirstEditorGroup"
+  },
+  {
+    "key": "ctrl+2",
+    "command": "workbench.action.focusSecondEditorGroup"
+  },
+  {
+    "key": "ctrl+3",
+    "command": "workbench.action.focusThirdEditorGroup"
+  },
+  {
+    "key": "ctrl+4",
+    "command": "workbench.action.focusFourthEditorGroup"
+  },
+  {
+    "key": "ctrl+5",
+    "command": "workbench.action.focusFifthEditorGroup"
+  },
+  {
+    "key": "ctrl+6",
+    "command": "workbench.action.focusSixthEditorGroup"
+  },
+  {
+    "key": "ctrl+7",
+    "command": "workbench.action.focusSeventhEditorGroup"
+  },
+  {
+    "key": "ctrl+8",
+    "command": "workbench.action.focusEighthEditorGroup"
+  },
+  {
+    "key": "ctrl+9",
+    "command": "workbench.action.focusLastEditorGroup"
+  },
+  {
+    "key": "cmd+0",
+    "command": "-workbench.action.focusSideBar"
+  },
+  {
+    "key": "cmd+0",
+    "command": "workbench.action.browser.resetZoom",
+    "when": "browserFocused && browserHasUrl && !browserHasError && activeEditor == 'workbench.editor.browser'"
+  },
+  {
+    "key": "cmd+numpad0",
+    "command": "-workbench.action.browser.resetZoom",
+    "when": "browserFocused && browserHasUrl && !browserHasError && activeEditor == 'workbench.editor.browser'"
+  },
+  {
+    "key": "cmd+0",
+    "command": "workbench.action.zoomReset"
+  },
+  {
+    "key": "cmd+numpad0",
+    "command": "-workbench.action.zoomReset"
+  },
+  {
+    "key": "cmd+[",
+    "command": "workbench.action.navigateBack",
+    "when": "canNavigateBack"
+  },
+  {
+    "key": "ctrl+-",
+    "command": "-workbench.action.navigateBack",
+    "when": "canNavigateBack"
+  },
+  {
+    "key": "cmd+]",
+    "command": "workbench.action.navigateForward",
+    "when": "canNavigateForward"
+  },
+  {
+    "key": "ctrl+shift+-",
+    "command": "-workbench.action.navigateForward",
+    "when": "canNavigateForward"
+  },
+  {
+    "key": "ctrl+cmd+f",
+    "command": "-workbench.action.toggleFullScreen",
+    "when": "!isIOS"
+  },
+  {
+    "key": "ctrl+cmd+f",
+    "command": "search.action.openNewEditor"
+  },
+]
