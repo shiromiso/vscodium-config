@@ -1,0 +1,10 @@
+abacusai.abacusai-agent
+dcasella.monokai-plusplus
+detachhead.basedpyright
+jeanp413.open-remote-ssh
+jellydn.vscode-settings-cycler
+kilocode.kilo-code
+lixucheng.highlight-selection
+llvm-vs-code-extensions.vscode-clangd
+monokai.theme-monokai-pro-vscode
+openai.chatgpt
