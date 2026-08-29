@@ -1,6 +1,7 @@
 abacusai.abacusai-agent
 dcasella.monokai-plusplus
 detachhead.basedpyright
+dingzhaojie.bit-peek
 jeanp413.open-remote-ssh
 jellydn.vscode-settings-cycler
 kilocode.kilo-code
